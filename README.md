@@ -1,5 +1,7 @@
-## Hi there 👋
+## Hi there 👋 
 
+- 🔭 I’m currently working on AI gateway ...
+- 📫 How to reach me: ggfugg8@icloud.com
 <!--
 **Ranrix/Ranrix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
